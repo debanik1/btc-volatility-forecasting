@@ -5,7 +5,7 @@
   "files": [
     {
       "path": ".gitattributes",
-      "sha256": "680d0f947c6b2bc18df32314fca07da51f41da2960318b34a3f5a450768d94f1"
+      "sha256": "2db655fd4a7a23efcbb8b06b646d682c59859757d6588c1d31bf56241f0e2b3c"
     },
     {
       "path": ".github/workflows/checks.yml",
@@ -85,7 +85,7 @@
     },
     {
       "path": "research_source_manifest.json",
-      "sha256": "da8e1217bed30f605646ca6cd419c9d71e8ccc11ddea1bbc97267f11467eb28f"
+      "sha256": "3da99f9d12a27be2fda4bd2b527b559e888ced7251f3b41784d8d93e3399865d"
     },
     {
       "path": "results/reported/loss_influence.csv",
@@ -138,6 +138,10 @@
     {
       "path": "tests/test_numerics.py",
       "sha256": "81b2c3b6da620e1eb3f3c99326591c02a0983d0938d9adc0b4b64b3511256187"
+    },
+    {
+      "path": "tests/test_release.py",
+      "sha256": "ec210c5318d7b5e4ca2019dacea98e41dcf8b9bd6d0b462a6484b642ec31ac86"
     },
     {
       "path": "tests/test_runner.py",
