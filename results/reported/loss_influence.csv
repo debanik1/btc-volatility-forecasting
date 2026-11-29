@@ -1,0 +1,3 @@
+comparison,n,mean_loss_improvement,positive_day_pct,top5_share_of_absolute_differences_pct,min_leave_one_day_out_mean,max_leave_one_day_out_mean
+late_RV_gain,1035,0.0219095397347268,60,14.9478364960392,0.0197962745383931,0.0329059730330479
+event_recency_gain,1035,0.00800595063813312,66.1835748792271,9.17955268273311,0.00741051134129295,0.00993736870010529

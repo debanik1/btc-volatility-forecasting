@@ -1,0 +1,147 @@
+{
+  "name": "btc-volatility-forecasting",
+  "kind": "unpublished_repository_draft",
+  "reported_results": "Rounded transcriptions; original forecast exports not bundled",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "680d0f947c6b2bc18df32314fca07da51f41da2960318b34a3f5a450768d94f1"
+    },
+    {
+      "path": ".github/workflows/checks.yml",
+      "sha256": "ccd60fae67bf2c763a515f97d58ce1a5fd4265fb4314417108a0a3c7dc535862"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "ad9dbd73b632a31a935d7d4053ce568b768de3b08c00246e4018d5f92a891e61"
+    },
+    {
+      "path": "docs/LIMITATIONS.md",
+      "sha256": "392b9fe201019acc15f77834304da1e3ebc5cd0c9dd8f1c51696120045754f77"
+    },
+    {
+      "path": "docs/METHODOLOGY.md",
+      "sha256": "08a27d9dca8bbcc8cc2d1f1f1307cc4980c203ba31928a1753cf502530ff7740"
+    },
+    {
+      "path": "docs/PUBLISHING.md",
+      "sha256": "a54dfc4d1a4c9820af5039e20fced2a7cd749c604c4a05613b14e962ffa83739"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "sha256": "de5c66e68da0d418186f3ad504a56ebe07a6e3c4a0cbf68d62d027711715d824"
+    },
+    {
+      "path": "docs/RESULTS.md",
+      "sha256": "dbf6ffb2a5ab5fbd95933735fc47a3bed33990e849b09966eaa38b72e5cdd18e"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "sha256": "c1463ff740ba52919a94af0e6e8732dd4fea3c8d4608f50f6202022aa8e43761"
+    },
+    {
+      "path": "README.md",
+      "sha256": "46ad7332af8700a409754a5da094c6d6872e183b989c9263db734da5591a6d14"
+    },
+    {
+      "path": "requirements-test.txt",
+      "sha256": "d400734a80ed09000d90321015eb256df9b3e38a0182c891c3f1e6c662c565c2"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "ad06c48ed70a20ad4a074b349bf57be5f39d017f81aae6394e4925d8d9ec9b43"
+    },
+    {
+      "path": "research/lee_audit.py",
+      "sha256": "b0c419a1949f40ffbd6ae7c9c2956ab54b582f1cab614e5b67d6ba604b3a08d6"
+    },
+    {
+      "path": "research/lee_baseline_review.py",
+      "sha256": "c37aff579f3fbb2db52255bce99edfcd1318390a09efea93ef94c53eff966104"
+    },
+    {
+      "path": "research/lee_baselines.py",
+      "sha256": "66247793c9735ef3c535f6b21a31bfdb25df96c6192ed779686f527525efe54d"
+    },
+    {
+      "path": "research/lee_counts.py",
+      "sha256": "b9fe20b0a9225f1398f70e538bd6b2d5db1ee66263c230b3e202487da7eb0d37"
+    },
+    {
+      "path": "research/lee_late_rv.py",
+      "sha256": "4824c4d07a2b3353d8a5440ff757ee78edc9ce4387a36110ece319d3b107b4b6"
+    },
+    {
+      "path": "research/lee_pilot.py",
+      "sha256": "58ea1a16a6ccf1bffe5d05e0008e7c950dec62fe8bf815de52141125951efbca"
+    },
+    {
+      "path": "research/lee_stress_day_audit.py",
+      "sha256": "76f8200b540b540fa73bf8264d559d7c3d799b45fa277ef9c1d8b9453abe0c1f"
+    },
+    {
+      "path": "research/lee_timing.py",
+      "sha256": "c8c049a4b0becc671809163e7aa2374ff1f879dc2eafa2625c31c5391b9c5ab2"
+    },
+    {
+      "path": "research_source_manifest.json",
+      "sha256": "da8e1217bed30f605646ca6cd419c9d71e8ccc11ddea1bbc97267f11467eb28f"
+    },
+    {
+      "path": "results/reported/loss_influence.csv",
+      "sha256": "754d1cc94dc0748d5fa5ba7abc47e447a34b7912e47744a1b0df91caf7563e90"
+    },
+    {
+      "path": "results/reported/model_scores.csv",
+      "sha256": "459a4fdb47f6dea7e74d2405efe75065c7979a1e731e5d568f46c15782aad08b"
+    },
+    {
+      "path": "results/reported/paired_intervals.csv",
+      "sha256": "5b35d42549eaebd6adf800ae02e21d5ffe111fac971b1ecc3835c5247bd98f7c"
+    },
+    {
+      "path": "results/reported/provenance.json",
+      "sha256": "8802562151d24e5c9de3e388a6164844c135e313b4b78dc8aad1f301bc2ddebb"
+    },
+    {
+      "path": "results/reported/stress_day_forecasts.csv",
+      "sha256": "840bb2a7050d4b960e23d331de02944f4a101dec45b73ba75f1bf1ef0ff5cca7"
+    },
+    {
+      "path": "results/reported/stress_day_largest_bars.csv",
+      "sha256": "ab7b3355a8f7f9e690748aa13dcaac8d223653783929126fb0ac006222724288"
+    },
+    {
+      "path": "results/reported/yearly_scores.csv",
+      "sha256": "cc8ac6d757ba65ac64255e2af8adba34dee67e52be5b1347461dd4dc81937a89"
+    },
+    {
+      "path": "scripts/Audit-LossInfluence.ps1",
+      "sha256": "805135699fd931339694c5a9b41165b7dfaeade452176f7590765bbf064b5d06"
+    },
+    {
+      "path": "scripts/Publish-Repository.ps1",
+      "sha256": "1c1d5d51c4aa0d622fbb9d5a180ad3087a15cf53008c50be67c32187c5bf506a"
+    },
+    {
+      "path": "scripts/Run-Project.ps1",
+      "sha256": "6ab0477def55bffe99984b3b55b70da2c5934a64134eac01c32cdd65e8464cc7"
+    },
+    {
+      "path": "scripts/run_pipeline.py",
+      "sha256": "6b253ca332516e77fefc2f477f086eca826b6ee694d3e3f39d6d1211ffca437b"
+    },
+    {
+      "path": "scripts/summarize_results.py",
+      "sha256": "d5d11326de5aa7b93d572cae1aa52e5089f3a2c0f5685f801a9a717a77e556e0"
+    },
+    {
+      "path": "tests/test_numerics.py",
+      "sha256": "81b2c3b6da620e1eb3f3c99326591c02a0983d0938d9adc0b4b64b3511256187"
+    },
+    {
+      "path": "tests/test_runner.py",
+      "sha256": "7f914f3b6e2cd0e643ae0b5735cec0466951faf42d968361f8fcf81042ea120a"
+    }
+  ]
+}

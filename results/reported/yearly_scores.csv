@@ -1,0 +1,7 @@
+experiment,year,Persistence,EWMA,GARCH_1_1,HAR_reference,HAR_event_recency,HAR_late_RV,HAR_late_RV_plus_event_recency
+baselines,2024,0.422148,0.382811,0.313190,0.270811,,,
+baselines,2025,0.491594,0.428240,0.365087,0.307338,,,
+baselines,2026,0.389217,0.359637,0.275426,0.227358,,,
+intraday_control,2024,,,,0.270811,0.261915,0.245968,0.246555
+intraday_control,2025,,,,0.307338,0.300536,0.293028,0.293630
+intraday_control,2026,,,,0.227358,0.218977,0.199855,0.198646

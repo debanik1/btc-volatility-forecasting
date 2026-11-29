@@ -1,0 +1,16 @@
+experiment,model,n,QLIKE,MAE_daily_volatility_percentage_points
+baselines,Persistence,1035,0.436966,0.710540
+baselines,EWMA,1035,0.392025,0.795967
+baselines,GARCH_1_1,1035,0.320400,0.740709
+baselines,HAR_logRV_1_7_30,1035,0.270929,0.684373
+counts,HAR_original,1035,0.270929,0.684373
+counts,HAR_matched,1035,0.270960,0.684557
+counts,HAR_plus_counts,1035,0.271044,0.686074
+timing,HAR_reference,1035,0.270929,0.684373
+timing,HAR_counts,1035,0.271044,0.686074
+timing,HAR_counts_recency,1035,0.262923,0.667173
+timing,HAR_counts_recency_cluster,1035,0.262899,0.665668
+intraday_control,HAR_reference,1035,0.270929,0.684373
+intraday_control,HAR_event_recency,1035,0.262923,0.667173
+intraday_control,HAR_late_RV,1035,0.249020,0.639526
+intraday_control,HAR_late_RV_plus_event_recency,1035,0.249084,0.640013

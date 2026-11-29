@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "path": "research/lee_audit.py",
+      "original_source_sha256": "b0c419a1949f40ffbd6ae7c9c2956ab54b582f1cab614e5b67d6ba604b3a08d6",
+      "packaged_sha256": "b0c419a1949f40ffbd6ae7c9c2956ab54b582f1cab614e5b67d6ba604b3a08d6",
+      "change": "LF line-ending normalization only"
+    },
+    {
+      "path": "research/lee_baseline_review.py",
+      "original_source_sha256": "c37aff579f3fbb2db52255bce99edfcd1318390a09efea93ef94c53eff966104",
+      "packaged_sha256": "c37aff579f3fbb2db52255bce99edfcd1318390a09efea93ef94c53eff966104",
+      "change": "LF line-ending normalization only"
+    },
+    {
+      "path": "research/lee_baselines.py",
+      "original_source_sha256": "66247793c9735ef3c535f6b21a31bfdb25df96c6192ed779686f527525efe54d",
+      "packaged_sha256": "66247793c9735ef3c535f6b21a31bfdb25df96c6192ed779686f527525efe54d",
+      "change": "LF line-ending normalization only"
+    },
+    {
+      "path": "research/lee_counts.py",
+      "original_source_sha256": "b9fe20b0a9225f1398f70e538bd6b2d5db1ee66263c230b3e202487da7eb0d37",
+      "packaged_sha256": "b9fe20b0a9225f1398f70e538bd6b2d5db1ee66263c230b3e202487da7eb0d37",
+      "change": "LF line-ending normalization only"
+    },
+    {
+      "path": "research/lee_late_rv.py",
+      "original_source_sha256": "4824c4d07a2b3353d8a5440ff757ee78edc9ce4387a36110ece319d3b107b4b6",
+      "packaged_sha256": "4824c4d07a2b3353d8a5440ff757ee78edc9ce4387a36110ece319d3b107b4b6",
+      "change": "LF line-ending normalization only"
+    },
+    {
+      "path": "research/lee_pilot.py",
+      "original_source_sha256": "58ea1a16a6ccf1bffe5d05e0008e7c950dec62fe8bf815de52141125951efbca",
+      "packaged_sha256": "58ea1a16a6ccf1bffe5d05e0008e7c950dec62fe8bf815de52141125951efbca",
+      "change": "LF line-ending normalization only"
+    },
+    {
+      "path": "research/lee_stress_day_audit.py",
+      "original_source_sha256": "76f8200b540b540fa73bf8264d559d7c3d799b45fa277ef9c1d8b9453abe0c1f",
+      "packaged_sha256": "76f8200b540b540fa73bf8264d559d7c3d799b45fa277ef9c1d8b9453abe0c1f",
+      "change": "LF line-ending normalization only"
+    },
+    {
+      "path": "research/lee_timing.py",
+      "original_source_sha256": "c8c049a4b0becc671809163e7aa2374ff1f879dc2eafa2625c31c5391b9c5ab2",
+      "packaged_sha256": "c8c049a4b0becc671809163e7aa2374ff1f879dc2eafa2625c31c5391b9c5ab2",
+      "change": "LF line-ending normalization only"
+    }
+  ]
+}

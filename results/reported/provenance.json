@@ -1,0 +1,30 @@
+{
+  "kind": "transcribed_author_reported_console_summaries",
+  "market_data_recomputed_for_this_repository_draft": false,
+  "precision": "Tables retain the displayed precision of shared console summaries. Full original CSV precision is unavailable in this draft.",
+  "source_date_range": ["2020-01-01", "2026-10-31"],
+  "evaluation_date_range": ["2024-01-01", "2026-10-31"],
+  "evaluation_dates": 1035,
+  "evaluation_type": "retrospective; descriptive sample and successive model results were inspected",
+  "2026_is_partial": true,
+  "source_run_identifiers": {
+    "pilot": "20261115T135346_417119Z",
+    "baseline": "20261115T142945_270984Z",
+    "counts": "20261115T145757_636396Z",
+    "timing": "20261115T151704_857456Z",
+    "intraday_control": "20261115T154835_868087Z",
+    "stress_audit": "stress_day_20261129T0916055207741Z"
+  },
+  "reported_audit_status": {
+    "incomplete_days": 15,
+    "daily_rows": 2496,
+    "unverified_incomplete_day_closes": 0,
+    "daily_returns_requiring_review": 0,
+    "incomplete_days_retaining_RV": 0,
+    "stress_day_checks": "PASS",
+    "specifications_snapshot": "SAVED"
+  },
+  "paired_intervals": "Exploratory percentile moving-block intervals; 5000 repetitions; 7/14/30-day blocks; paired dates; not adjusted for selection or multiple comparisons; no full-pipeline refitting bootstrap.",
+  "not_included": ["raw archives", "all-date forecasts", "full historical run manifests", "original exact environment lockfiles"],
+  "license_scope": "No third-party market-data license or redistribution right is asserted by this repository."
+}
